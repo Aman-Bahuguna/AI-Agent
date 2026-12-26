@@ -1,0 +1,56 @@
+{
+  "technicians": [
+    {
+      "technician_id": "T01",
+      "name": "Ravi Kumar",
+      "skills": "AC,Fridge,Geyser",
+      "zone": "North"
+    },
+    {
+      "technician_id": "T02",
+      "name": "Amit Sharma",
+      "skills": "Washing Machine,Microwave,Fridge",
+      "zone": "Central"
+    },
+    {
+      "technician_id": "T03",
+      "name": "Suresh Verma",
+      "skills": "AC,Washing Machine,Microwave,Geyser",
+      "zone": "South"
+    }
+  ],
+  "customers": [
+    {"customer_id": "C01", "name": "Rahul Verma", "phone": "+91-9810000001", "address": "12 Sector 14, Rohini", "landmark": "Near City Mall Gate 2", "language": "en"},
+    {"customer_id": "C02", "name": "Priya Nair", "phone": "+91-9810000002", "address": "45 Indiranagar 2nd Stage", "landmark": "Opposite Metro Pillar 42", "language": "en"},
+    {"customer_id": "C03", "name": "Vikram Singh", "phone": "+91-9810000003", "address": "88 Civil Lines", "landmark": "Behind Shiv Mandir", "language": "hi"},
+    {"customer_id": "C04", "name": "Anjali Mehta", "phone": "+91-9810000004", "address": "21 Koramangala 4th Block", "landmark": "Near BDA Complex", "language": "hinglish"},
+    {"customer_id": "C05", "name": "Deepak Joshi", "phone": "+91-9810000005", "address": "7 Saket Block J", "landmark": "Near Select City Walk", "language": "en"},
+    {"customer_id": "C06", "name": "Sunita Devi", "phone": "+91-9810000006", "address": "33 Laxmi Nagar", "landmark": "Near V3S Mall", "language": "hi"},
+    {"customer_id": "C07", "name": "Karan Malhotra", "phone": "+91-9810000007", "address": "19 Malviya Nagar", "landmark": "Opposite Mother Dairy", "language": "hinglish"},
+    {"customer_id": "C08", "name": "Neha Kapoor", "phone": "+91-9810000008", "address": "54 Rajouri Garden", "landmark": "Near TDI Mall", "language": "en"},
+    {"customer_id": "C09", "name": "Arjun Patel", "phone": "+91-9810000009", "address": "102 Dwarka Sector 10", "landmark": "Behind Ryan International School", "language": "en"},
+    {"customer_id": "C10", "name": "Meena Iyer", "phone": "+91-9810000010", "address": "14 Hauz Khas", "landmark": "Near Deer Park Gate", "language": "en"},
+    {"customer_id": "W01", "name": "Rohan Das", "phone": "+91-9820000001", "address": "61 Pitampura", "landmark": "Near Kohat Enclave Metro", "language": "en"},
+    {"customer_id": "W02", "name": "Kavita Rao", "phone": "+91-9820000002", "address": "9 Lajpat Nagar", "landmark": "Opposite Central Market", "language": "hi"},
+    {"customer_id": "W03", "name": "Manish Tiwari", "phone": "+91-9820000003", "address": "77 Patel Nagar", "landmark": "Near Shadipur Metro", "language": "hinglish"},
+    {"customer_id": "W04", "name": "Pooja Gupta", "phone": "+91-9820000004", "address": "28 Vasant Kunj", "landmark": "Near Ambience Mall", "language": "en"}
+  ],
+  "visits": [
+    {"visit_id": "V01", "customer_id": "C01", "appliance": "AC", "original_slot": "09:00-11:00", "sim_dtmf": "1", "sim_reply": "AC is not cooling properly, please come near City Mall Gate 2 between 9 AM and 11 AM."},
+    {"visit_id": "V02", "customer_id": "C02", "appliance": "Washing Machine", "original_slot": "09:00-11:00", "sim_dtmf": "1", "sim_reply": "Washing machine is leaking water during spin cycle, opposite Metro Pillar 42, 09:00-11:00 works."},
+    {"visit_id": "V03", "customer_id": "C03", "appliance": "Fridge", "original_slot": "11:00-13:00", "sim_dtmf": "1", "sim_reply": "फ्रिज ठंडा नहीं कर रहा है, शिव मंदिर के पीछे, सुबह 11 से 1 बजे आना।"},
+    {"visit_id": "V04", "customer_id": "C04", "appliance": "AC", "original_slot": "11:00-13:00", "sim_dtmf": "2", "sim_reply": "Please cancel tomorrow's visit, I am travelling."},
+    {"visit_id": "V05", "customer_id": "C05", "appliance": "Microwave", "original_slot": "14:00-16:00", "sim_dtmf": "NO_ANSWER", "sim_reply": ""},
+    {"visit_id": "V06", "customer_id": "C06", "appliance": "Geyser", "original_slot": "14:00-16:00", "sim_dtmf": "7", "sim_reply": ""},
+    {"visit_id": "V07", "customer_id": "C07", "appliance": "Washing Machine", "original_slot": "16:00-18:00", "sim_dtmf": "3", "sim_reply": "Meri washing machine awaz kar rahi hai, Mother Dairy ke saamne, sham 4 se 6 baje aa jao."},
+    {"visit_id": "V08", "customer_id": "C08", "appliance": "AC", "original_slot": "14:00-16:00", "sim_dtmf": "1", "sim_reply": "There is a burning smell coming from the AC indoor unit! Near TDI Mall."},
+    {"visit_id": "V09", "customer_id": "C09", "appliance": "Fridge", "original_slot": "16:00-18:00", "sim_dtmf": "1", "sim_reply": "Actually, come sometime after lunch, maybe. Fridge freezer has ice buildup."},
+    {"visit_id": "V10", "customer_id": "C10", "appliance": "Microwave", "original_slot": "11:00-13:00", "sim_dtmf": "1", "sim_reply": "Do not call me again."}
+  ],
+  "waiting_list": [
+    {"wait_id": "WL01", "customer_id": "W01", "appliance": "AC", "issue_summary": "AC water dripping indoors", "preferred_slot": "11:00-13:00", "priority": 1},
+    {"wait_id": "WL02", "customer_id": "W02", "appliance": "Fridge", "issue_summary": "फ्रिज से आवाज आ रही है", "preferred_slot": "14:00-16:00", "priority": 2},
+    {"wait_id": "WL03", "customer_id": "W03", "appliance": "Washing Machine", "issue_summary": "Drain pipe blocked", "preferred_slot": "14:00-16:00", "priority": 3},
+    {"wait_id": "WL04", "customer_id": "W04", "appliance": "Geyser", "issue_summary": "Water not heating", "preferred_slot": "16:00-18:00", "priority": 4}
+  ]
+}

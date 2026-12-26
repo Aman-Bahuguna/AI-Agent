@@ -1,0 +1,145 @@
+{
+  "visit_date": "2026-12-27",
+  "model_mode": "groq",
+  "backends": {
+    "sql": "postgresql",
+    "doc": "mongodb"
+  },
+  "total_visits": 10,
+  "schedule_by_technician": [
+    {
+      "technician_id": "T02",
+      "technician_name": "Amit Sharma",
+      "zone": "Central",
+      "visit_date": "2026-12-27",
+      "time_slot": "09:00-11:00",
+      "visit_id": "V02",
+      "customer_name": "Priya Nair",
+      "phone": "+91-9810000002",
+      "appliance": "Washing Machine",
+      "issue_summary": "leaking water during spin cycle",
+      "landmark": "opposite Metro Pillar 42",
+      "source": "booked",
+      "decision_reason": "Assigned Amit Sharma (T02) to 09:00-11:00 for Washing Machine based on skill match and availability."
+    },
+    {
+      "technician_id": "T02",
+      "technician_name": "Amit Sharma",
+      "zone": "Central",
+      "visit_date": "2026-12-27",
+      "time_slot": "16:00-18:00",
+      "visit_id": "V07",
+      "customer_name": "Karan Malhotra",
+      "phone": "+91-9810000007",
+      "appliance": "Washing Machine",
+      "issue_summary": "awaz kar rahi hai",
+      "landmark": "Mother Dairy ke saamne",
+      "source": "booked",
+      "decision_reason": "Assigned Amit Sharma (T02) to 16:00-18:00 for Washing Machine based on skill match and availability."
+    },
+    {
+      "technician_id": "T01",
+      "technician_name": "Ravi Kumar",
+      "zone": "North",
+      "visit_date": "2026-12-27",
+      "time_slot": "09:00-11:00",
+      "visit_id": "V01",
+      "customer_name": "Rahul Verma",
+      "phone": "+91-9810000001",
+      "appliance": "AC",
+      "issue_summary": "not cooling properly",
+      "landmark": "Near City Mall Gate 2",
+      "source": "booked",
+      "decision_reason": "Assigned Ravi Kumar (T01) to 09:00-11:00 for AC based on skill match and availability."
+    },
+    {
+      "technician_id": "T01",
+      "technician_name": "Ravi Kumar",
+      "zone": "North",
+      "visit_date": "2026-12-27",
+      "time_slot": "11:00-13:00",
+      "visit_id": "V03",
+      "customer_name": "Vikram Singh",
+      "phone": "+91-9810000003",
+      "appliance": "Fridge",
+      "issue_summary": "फ्रिज ठंडा नहीं कर रहा है",
+      "landmark": "शिव मंदिर के पीछे",
+      "source": "booked",
+      "decision_reason": "Assigned Ravi Kumar (T01) to 11:00-13:00 for Fridge based on skill match and availability."
+    },
+    {
+      "technician_id": "T03",
+      "technician_name": "Suresh Verma",
+      "zone": "South",
+      "visit_date": "2026-12-27",
+      "time_slot": "11:00-13:00",
+      "visit_id": "V-WL01",
+      "customer_name": "Rohan Das",
+      "phone": "+91-9820000001",
+      "appliance": "AC",
+      "issue_summary": "AC water dripping indoors",
+      "landmark": "Near Kohat Enclave Metro",
+      "source": "waitlist",
+      "decision_reason": "Backfilled freed slot 11:00-13:00 with waiting-list customer Rohan Das (WL01, priority 1)."
+    }
+  ],
+  "human_handoffs_count": 5,
+  "sample_mongo_document": {
+    "_id": "DOC-23902847",
+    "created_at": "2026-12-26T16:08:56.030178+00:00",
+    "visit_id": "V04",
+    "customer_id": "C04",
+    "customer_name": "Anjali Mehta",
+    "visit_date": "2026-12-27",
+    "dtmf_input": "3",
+    "call_outcome": "rescheduled",
+    "final_status": "needs_human",
+    "handoff_required": true,
+    "handoff_priority": "NORMAL",
+    "handoff_reason": "Requested slot 09:00-11:00 is fully booked (alternatives: 11:00-13:00, 14:00-16:00, 16:00-18:00).",
+    "decision_reason": "Sent to human (NORMAL): Requested slot 09:00-11:00 is fully booked (alternatives: 11:00-13:00, 14:00-16:00, 16:00-18:00).",
+    "assigned_technician": null,
+    "assigned_slot": null,
+    "freed_slot": null,
+    "waitlist_backfill": null,
+    "extracted_json": {
+      "language": "en",
+      "appliance": "AC",
+      "appliance_problem": "not cooling",
+      "address_landmark": "Near BDA Complex",
+      "preferred_time_slot": "09:00-11:00",
+      "intent": "reschedule",
+      "is_vague_time": false,
+      "is_urgent_safety": false,
+      "is_dnd": false,
+      "confidence": 0.9
+    },
+    "rag_answer": null,
+    "transcript": [
+      {
+        "speaker": "calling_agent",
+        "text": "Hello Anjali Mehta, this is Shramii regarding your AC repair tomorrow (11:00-13:00). Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "speaker": "customer_dtmf",
+        "text": "3"
+      },
+      {
+        "speaker": "calling_agent",
+        "text": "Sure, let's reschedule your visit. Please share your appliance problem, nearby landmark, and new preferred time slot."
+      },
+      {
+        "speaker": "customer_text",
+        "text": "My AC is not cooling. Please move my visit to 09:00-11:00 near BDA Complex."
+      },
+      {
+        "speaker": "decision_agent",
+        "text": "Sorry, the 09:00-11:00 slot is already full. Available slots tomorrow: 11:00-13:00, 14:00-16:00, 16:00-18:00. Passing to a human agent to confirm your choice."
+      },
+      {
+        "speaker": "human_handoff",
+        "text": "Sorry, the 09:00-11:00 slot is already full. Available slots tomorrow: 11:00-13:00, 14:00-16:00, 16:00-18:00. Passing to a human agent to confirm your choice."
+      }
+    ]
+  }
+}

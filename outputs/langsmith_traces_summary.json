@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-26T16:02:46.589085+00:00",
+  "langsmith_project": "shramii-voice-ai-agent",
+  "langsmith_uploaded": true,
+  "successful_trace": {
+    "run_id": "01a2b317-1ee3-7060-8f6d-484cf45bddc2",
+    "share_url": "https://aws.smith.langchain.com/public/6c5e90cc-19f8-4701-9fc1-a1bb2e11b987/r",
+    "error": null
+  },
+  "failed_trace": {
+    "run_id": "01a2b317-25eb-74ee-9c7e-30ad1dc6919c",
+    "share_url": "https://aws.smith.langchain.com/public/d03217f1-7d56-4a8c-86f3-67b4c802aaeb/r",
+    "error": "RuntimeError('Simulated telephony gateway timeout (503) for LangSmith failed-trace demo.')\n\nTraceback (most recent call last):\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\src\\run_langsmith_demo.py\", line 40, in run_langsmith_demo\n    graph.invoke({**state, \"simulate_failure\": True})\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\.venv\\Lib\\site-packages\\langgraph\\pregel\\main.py\", line 4078, in invoke\n    for chunk in self.stream(\n                 ^^^^^^^^^^^^\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\.venv\\Lib\\site-packages\\langgraph\\pregel\\main.py\", line 3126, in stream\n    for _ in runner.tick(\n             ^^^^^^^^^^^^\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\.venv\\Lib\\site-packages\\langgraph\\pregel\\_runner.py\", line 215, in tick\n    run_with_retry(\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\.venv\\Lib\\site-packages\\langgraph\\pregel\\_retry.py\", line 626, in run_with_retry\n    return task.proc.invoke(task.input, config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\.venv\\Lib\\site-packages\\langgraph\\_internal\\_runnable.py\", line 788, in invoke\n    input = context.run(step.invoke, input, config, **kwargs)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\.venv\\Lib\\site-packages\\langgraph\\_internal\\_runnable.py\", line 476, in invoke\n    ret = self.func(*args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\.venv\\Lib\\site-packages\\langsmith\\run_helpers.py\", line 824, in wrapper\n    function_result = run_container[\"context\"].run(func, *args, **kwargs)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Workplace\\shramii-voice-ai-agent\\src\\graph.py\", line 43, in calling_agent\n    raise RuntimeError(\nRuntimeError: Simulated telephony gateway timeout (503) for LangSmith failed-trace demo.\nDuring task with name 'calling_agent' and id '268e1987-ae8a-cb49-c745-ddca96c6ff58'\n"
+  }
+}

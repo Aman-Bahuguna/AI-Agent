@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: shramii-postgres
+    environment:
+      POSTGRES_USER: shramii
+      POSTGRES_PASSWORD: shramii_pass
+      POSTGRES_DB: shramii_db
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shramii -d shramii_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  mongo:
+    image: mongo:7
+    container_name: shramii-mongo
+    ports:
+      - "127.0.0.1:57017:27017"
+    volumes:
+      - mongodata:/data/db
+
+volumes:
+  pgdata:
+  mongodata:

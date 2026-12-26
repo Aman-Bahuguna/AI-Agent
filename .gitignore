@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local fallback DBs & temp files
+data/local_store.db
+data/local_mongo.jsonl
+*.log
+.pytest_cache/

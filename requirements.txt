@@ -1,0 +1,20 @@
+# Core agent stack
+langchain>=0.3.0
+langchain-core>=0.3.0
+langgraph>=0.2.0
+langsmith>=0.1.120
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# Optional LLM providers (auto-detected via .env)
+langchain-openai>=0.2.0
+langchain-google-genai>=2.0.0
+langchain-groq>=0.2.0
+
+# Databases (PostgreSQL + MongoDB)
+psycopg[binary]>=3.2.0
+pymongo>=4.8.0
+
+# Optional local RAG vector similarity fallback (no API key needed)
+scikit-learn>=1.5.0
+numpy>=1.26.0
